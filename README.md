@@ -2,8 +2,8 @@
 
 <h1 align="center">Dhito</h1>
 
-<p align="center"><b>Find it by what you remember. Then get it done.</b><br>
-Private, on-device search for your Mac: documents, photos, recordings, videos, notes and apps.</p>
+<p align="center"><b>Find any file on your Mac by describing it.</b><br>
+Searches inside your documents, photos, videos, recordings and notes. Your files never leave your Mac.</p>
 
 <p align="center"><a href="https://github.com/manzitwaal/ml-release/releases/latest/download/dhito-production.dmg"><b>Download for Mac</b></a> ·
 <a href="https://dhito.io"><b>Website</b></a> ·
